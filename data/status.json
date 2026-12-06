@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T18:07:53.756Z",
+  "checkedAt": "2026-12-06T00:01:41.300Z",
   "monitors": [
     {
       "id": "apple",
@@ -8,11 +8,11 @@
       "url": "https://www.apple.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 151,
-      "checkedAt": "2026-12-05T18:07:53.909Z",
+      "responseTimeMs": 186,
+      "checkedAt": "2026-12-06T00:01:41.487Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 124
+      "samples": 125
     },
     {
       "id": "microsoft",
@@ -20,11 +20,11 @@
       "url": "https://www.microsoft.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 345,
-      "checkedAt": "2026-12-05T18:07:54.133Z",
+      "responseTimeMs": 417,
+      "checkedAt": "2026-12-06T00:01:41.757Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 124
+      "samples": 125
     },
     {
       "id": "google",
@@ -32,11 +32,11 @@
       "url": "https://www.google.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 340,
-      "checkedAt": "2026-12-05T18:07:54.129Z",
+      "responseTimeMs": 121,
+      "checkedAt": "2026-12-06T00:01:41.464Z",
       "error": null,
-      "uptimePercent": 98.39,
-      "samples": 124
+      "uptimePercent": 98.4,
+      "samples": 125
     },
     {
       "id": "github",
@@ -44,11 +44,11 @@
       "url": "https://github.com/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 68,
-      "checkedAt": "2026-12-05T18:07:53.859Z",
+      "responseTimeMs": 153,
+      "checkedAt": "2026-12-06T00:01:41.494Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 124
+      "samples": 125
     },
     {
       "id": "cloudflare",
@@ -56,23 +56,23 @@
       "url": "https://www.cloudflare.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 362,
-      "checkedAt": "2026-12-05T18:07:54.152Z",
+      "responseTimeMs": 262,
+      "checkedAt": "2026-12-06T00:01:41.604Z",
       "error": null,
-      "uptimePercent": 99.19,
-      "samples": 124
+      "uptimePercent": 99.2,
+      "samples": 125
     },
     {
       "id": "amazon",
       "name": "Amazon",
       "url": "https://www.amazon.com/",
-      "status": "down",
-      "statusCode": null,
-      "responseTimeMs": 258,
-      "checkedAt": "2026-12-05T18:07:54.049Z",
-      "error": "fetch failed",
-      "uptimePercent": 99.19,
-      "samples": 124
+      "status": "operational",
+      "statusCode": 200,
+      "responseTimeMs": 249,
+      "checkedAt": "2026-12-06T00:01:41.593Z",
+      "error": null,
+      "uptimePercent": 99.2,
+      "samples": 125
     },
     {
       "id": "wikipedia",
@@ -80,11 +80,11 @@
       "url": "https://www.wikipedia.org/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 363,
-      "checkedAt": "2026-12-05T18:07:54.155Z",
+      "responseTimeMs": 203,
+      "checkedAt": "2026-12-06T00:01:41.548Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 124
+      "samples": 125
     },
     {
       "id": "youtube",
@@ -92,11 +92,11 @@
       "url": "https://www.youtube.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 203,
-      "checkedAt": "2026-12-05T18:07:53.995Z",
+      "responseTimeMs": 251,
+      "checkedAt": "2026-12-06T00:01:41.596Z",
       "error": null,
-      "uptimePercent": 99.19,
-      "samples": 124
+      "uptimePercent": 99.2,
+      "samples": 125
     },
     {
       "id": "pauzex",
@@ -104,11 +104,11 @@
       "url": "https://pauzex.devs.surf/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 194,
-      "checkedAt": "2026-12-05T18:07:53.988Z",
+      "responseTimeMs": 683,
+      "checkedAt": "2026-12-06T00:01:42.030Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 123
+      "samples": 124
     },
     {
       "id": "pauze",
@@ -116,11 +116,11 @@
       "url": "https://pauze.is-a.dev/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 217,
-      "checkedAt": "2026-12-05T18:07:54.012Z",
+      "responseTimeMs": 381,
+      "checkedAt": "2026-12-06T00:01:41.730Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 123
+      "samples": 124
     }
   ]
 }
