@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T01:55:39.436Z",
+  "checkedAt": "2026-12-31T09:07:23.779Z",
   "monitors": [
     {
       "id": "apple",
@@ -8,11 +8,11 @@
       "url": "https://www.apple.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 168,
-      "checkedAt": "2026-12-31T01:55:39.606Z",
+      "responseTimeMs": 123,
+      "checkedAt": "2026-12-31T09:07:23.903Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 206
+      "samples": 207
     },
     {
       "id": "microsoft",
@@ -20,11 +20,11 @@
       "url": "https://www.microsoft.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 291,
-      "checkedAt": "2026-12-31T01:55:39.769Z",
+      "responseTimeMs": 302,
+      "checkedAt": "2026-12-31T09:07:24.112Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 206
+      "samples": 207
     },
     {
       "id": "google",
@@ -32,11 +32,11 @@
       "url": "https://www.google.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 99,
-      "checkedAt": "2026-12-31T01:55:39.580Z",
+      "responseTimeMs": 109,
+      "checkedAt": "2026-12-31T09:07:23.920Z",
       "error": null,
       "uptimePercent": 99.03,
-      "samples": 206
+      "samples": 207
     },
     {
       "id": "github",
@@ -44,11 +44,11 @@
       "url": "https://github.com/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 128,
-      "checkedAt": "2026-12-31T01:55:39.608Z",
+      "responseTimeMs": 84,
+      "checkedAt": "2026-12-31T09:07:23.897Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 206
+      "samples": 207
     },
     {
       "id": "cloudflare",
@@ -56,11 +56,11 @@
       "url": "https://www.cloudflare.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 141,
-      "checkedAt": "2026-12-31T01:55:39.623Z",
+      "responseTimeMs": 115,
+      "checkedAt": "2026-12-31T09:07:23.927Z",
       "error": null,
-      "uptimePercent": 99.51,
-      "samples": 206
+      "uptimePercent": 99.52,
+      "samples": 207
     },
     {
       "id": "amazon",
@@ -68,11 +68,11 @@
       "url": "https://www.amazon.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 197,
-      "checkedAt": "2026-12-31T01:55:39.680Z",
+      "responseTimeMs": 119,
+      "checkedAt": "2026-12-31T09:07:23.932Z",
       "error": null,
-      "uptimePercent": 99.51,
-      "samples": 206
+      "uptimePercent": 99.52,
+      "samples": 207
     },
     {
       "id": "wikipedia",
@@ -80,11 +80,11 @@
       "url": "https://www.wikipedia.org/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 148,
-      "checkedAt": "2026-12-31T01:55:39.633Z",
+      "responseTimeMs": 130,
+      "checkedAt": "2026-12-31T09:07:23.943Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 206
+      "samples": 207
     },
     {
       "id": "youtube",
@@ -92,11 +92,11 @@
       "url": "https://www.youtube.com/",
       "status": "operational",
       "statusCode": 200,
-      "responseTimeMs": 192,
-      "checkedAt": "2026-12-31T01:55:39.677Z",
+      "responseTimeMs": 180,
+      "checkedAt": "2026-12-31T09:07:23.994Z",
       "error": null,
-      "uptimePercent": 99.51,
-      "samples": 206
+      "uptimePercent": 99.52,
+      "samples": 207
     },
     {
       "id": "pauzex",
@@ -104,11 +104,11 @@
       "url": "https://pauzex.devs.surf/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 592,
-      "checkedAt": "2026-12-31T01:55:40.078Z",
+      "responseTimeMs": 451,
+      "checkedAt": "2026-12-31T09:07:24.266Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 205
+      "samples": 206
     },
     {
       "id": "pauze",
@@ -116,11 +116,11 @@
       "url": "https://pauze.is-a.dev/",
       "status": "operational",
       "statusCode": 206,
-      "responseTimeMs": 303,
-      "checkedAt": "2026-12-31T01:55:39.792Z",
+      "responseTimeMs": 258,
+      "checkedAt": "2026-12-31T09:07:24.075Z",
       "error": null,
       "uptimePercent": 100,
-      "samples": 205
+      "samples": 206
     }
   ]
 }
